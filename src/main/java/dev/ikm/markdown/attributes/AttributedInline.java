@@ -28,7 +28,7 @@ import org.commonmark.node.CustomNode;
  * remainder.
  *
  * <p>Renderers should merge {@link #getAttributes()} into the active
- * {@link jfx.incubator.scene.control.richtext.model.StyleAttributeMap StyleAttributeMap}
+ * {@code jfx.incubator.scene.control.richtext.model.StyleAttributeMap}
  * (or the equivalent in their target) and recurse into the children.
  */
 public final class AttributedInline extends CustomNode {
